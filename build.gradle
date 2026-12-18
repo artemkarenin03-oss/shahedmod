@@ -57,5 +57,4 @@ tasks.named('jar', Jar).configure {
         'Implementation-Version': project.jar.archiveVersion,
         'Implementation-Vendor' : 'shahedmod'
     ])
-    finalizedBy 'reobfJar'
 }
