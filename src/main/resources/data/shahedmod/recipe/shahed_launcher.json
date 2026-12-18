@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "shahedmod:shahed_scrap"
+    },
+    {
+      "item": "shahedmod:shahed_scrap"
+    },
+    {
+      "item": "shahedmod:shahed_scrap"
+    },
+    {
+      "item": "shahedmod:shahed_scrap"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:lever"
+    }
+  ],
+  "result": {
+    "id": "shahedmod:shahed_launcher",
+    "count": 1
+  }
+}
